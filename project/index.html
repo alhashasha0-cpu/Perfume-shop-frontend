@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>متجر عطور M.H | عطور رجالية ونسائية أصلية</title>
+<meta name="description" content="متجر عطور M.H – عطور رجالية ونسائية، تركيب وأصلية، أسعار مميزة وتواصل مباشر. اكتشف مجموعتنا الآن.">
+
+  <!-- CSS الخارجي -->
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<!-- زر السلة -->
+<button class="cart-fab" id="cartBtn" type="button">
+  🛒 <span class="cart-count" id="cartCount">0</span>
+</button>
+
+<!-- خلفية -->
+<div class="cart-backdrop" id="cartBackdrop"></div>
+
+<!-- لوحة السلة -->
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <header class="cart-header">
+    <h3>سلة المشتريات</h3>
+    <button class="cart-close" id="cartClose" type="button">✕</button>
+  </header>
+
+  <div class="cart-body" id="cartItems"></div>
+
+  <footer class="cart-footer">
+    <div class="cart-row">
+      <span>المجموع</span>
+      <b id="cartTotal">0.00 JOD</b>
+    </div>
+
+    <div class="cart-actions">
+      <button class="cart-btn" id="clearCart" type="button">تفريغ السلة</button>
+      <button class="cart-btn primary" id="checkoutBtn" type="button">إتمام الطلب</button>
+    </div>
+
+    <p class="cart-note" id="checkoutNote" style="display:none;"></p>
+  </footer>
+</aside>
+
+<!-- اربط ملف الجافاسكربت -->
+<script src="app.js" defer></script>
+
+
+<body>
+
+<header>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="العودة للأعلى">
+      <span class="logo"><img src="New folder/mh.png" alt="logo"></span>
+      <span>متجر MH للعطر </span>
+    </a>
+
+    <nav aria-label="روابط التنقل">
+      <ul>
+        <li><a href="men.html">عطور رجالي</a></li>
+        <li><a href="women.html">عطور نسائي</a></li>
+        <li><a href="#about">عن البراند</a></li>
+        <li><a href="#collection">الكوليكشن</a></li>
+        <li><a href="#faq">الأسئلة</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+
+    <div class="cta">
+      <a class="btn" href="#collection">استعرض العطور</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="container hero">
+    <div class="hero-grid">
+      <div class="panel hero-left">
+        <span class="kicker">براند عطور • فخامة هادئة • ثبات وفوحان</span>
+        <h1>عطور تحكي قصة… وتترك أثر</h1>
+        
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#collection">شاهد الكوليكشن</a>
+          <a class="btn" href="#about">تعرف أكثر</a>
+        </div>
+
+        <div class="mini-stats" aria-label="معلومات سريعة">
+          <div class="stat">
+            <b>ثبات قوي</b>
+            <span>يدوم لساعات طويلة</span>
+          </div>
+          <div class="stat">
+            <b>مكونات مختارة</b>
+            <span>نوتات متوازنة وفاخرة</span>
+          </div>
+          <div class="stat">
+            <b>مناسب للهدايا</b>
+            <span>تغليف أنيق وخيارات متعددة</span>
+          </div>
+        </div>
+      </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>عن البراند</h2>
+          <p>قصة قصيرة + وعد واضح للعميل</p>
+        </div>
+        <div class="muted">Made in: <b style="color:var(--text)">Jordan</b></div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="row">
+            <div class="icon">1</div>
+            <div>
+              <b>هوية واضحة</b>
+              <div class="muted">عطور مصممة لتكون فخمة بدون مبالغة.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="row">
+            <div class="icon">2</div>
+            <div>
+              <b>جودة وثبات</b>
+              <div class="muted">تركيز قوي وتوازن بين الفوحان والنعومة.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="row">
+            <div class="icon">3</div>
+            <div>
+              <b>تجربة شراء بسيطة</b>
+              <div class="muted">اختيار سريع + طلب مباشر عبر واتساب.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section id="collection">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>الكوليكشن</h2>
+          <p>بدّل الأسماء والأسعار حسب منتجاتك</p>
+        </div>
+        <a class="btn" href="#contact">اطلب كوليكشن كامل</a>
+      </div>
+
+      <div class="products">
+        <!-- 1 (خمرة) -->
+          <article class="card product">
+              <img src="New folder (2)/عطر لطافة خمرة.png" alt="عطر خمرة من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر خمرة للرجال من لطافة </b>
+              <div class="price">
+                <b>22.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button type="button" class="btn primary"
+                  onclick="addToCart({id:'p5', name:'عطر خمرة للرجال من لطافة ', price:22.00, qty:1, img:'New folder (2)/عطر لطافة خمرة.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر خمرة للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+         <!-- 2 (خمرة قهوة) -->
+        <article class="card product">
+              <img src="New folder (2)/عطر لطافة خمرة قهوة.png" alt="عطر لطافة خمرة قهوة">
+            <div class="prod-body">
+              <b>عطر خمرة قهوة للرجال من لطافة </b>
+              <div class="price">
+                <b>22.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p6', name:'عطر خمرة قهوة للرجال من لطافة ', price:22.00, qty:1, img:'New folder (2)/عطر لطافة خمرة قهوة.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر خمرة قهوة للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+        <!-- 3 -->
+  <article class="card product">
+    <img src="New folder/5.png" alt="Amber Kiss"  />
+    <div class="prod-body">
+      <b>عطر يارا الكاندي </b>
+      <div class="price"><b>12.00 JOD</b><div class="qty"></div></div>
+      <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+<button type="button" class="btn primary"
+  onclick="addToCart({id:'p5', name:'عطر يارا الكاندي', price:12.00, qty:1, img:'New folder/5.png', note:'100ml'})">
+  أضف للسلة
+</button>
+        <a class="btn" href="index.html#contact" onclick="prefill('عطر يارا الكاندي')">اسأل عنه</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- 4 -->
+  <article class="card product">
+    <img src="New folder/25.png" alt="Soft Cashmere"  />
+    <div class="prod-body">
+      <b>عطر يارا البرتقالي</b>
+      <div class="price"><b>12.00 JOD</b><div class="qty"></div></div>
+      <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+<button type="button" class="btn primary"
+  onclick="addToCart({id:'p25', name:'يارا البرتقالي', price:12.00, qty:1, img:'New folder/25.png', note:'50ml'})">
+  أضف للسلة
+</button>
+        <a class="btn" href="index.html#contact" onclick="prefill('يارا البرتقالي')">اسأل عنه</a>
+      </div>
+    </div>
+  </article>
+
+    <!-- 22 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس ايس للرجال .png" alt="عطر  هوس ايس للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس ايس للرجال من الرصاصي</b>
+              <div class="price">
+                <b>35.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p22', name:'عطر  هوس ايس للرجال من الرصاصي', price:35.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس ايس للرجال .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس ايس للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 26 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس ماليبو للجنسين .png" alt="عطر  هوس ماليبو للجنسين من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس ماليبو للجنسين من الرصاصي</b>
+              <div class="price">
+                <b>35.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p26', name:'عطر  هوس ماليبو للجنسين من الرصاصي', price:35.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس ماليبو للجنسين .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس ماليبو للجنسين من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+                    <!-- 32 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة انا الابيض للجنسين.png" alt="عطر انا الابيض للجنسين من لطافة">
+            <div class="prod-body">
+              <b>عطر  انا الابيض للجنسين من لطافة</b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p32', name:'عطر  انا الابيض للجنسين من لطافة', price:8.00, qty:1, img:'New folder (2)/عطر لطافة انا الابيض للجنسين.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  انا الابيض للجنسين من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+  <article class="card product">
+    <img src="New folder/7.png" alt="Cherry Silk"  />
+    <div class="prod-body">
+      <b>عطر ميار من لطافه </b>
+      <div class="price"><b>13.00 JOD</b><div class="qty"></div></div>
+      <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+<button type="button" class="btn primary"
+  onclick="addToCart({id:'p7', name:'عطر ميار من لطافه', price:13.00, qty:1, img:'New folder/7.png', note:'100ml'})">
+  أضف للسلة
+</button>
+        <a class="btn" href="index.html#contact" onclick="prefill('عطر ميار من لطافه')">اسأل عنه</a>
+      </div>
+    </div>
+  </article>
+
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>أسئلة شائعة</h2>
+          <p>إجابات مختصرة تقلل الاستفسارات</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <details>
+            <summary>كم مدة الثبات؟</summary>
+            <p>يعتمد على نوع البشرة والجو، لكن غالبًا يدوم من 6 إلى 10 ساعات.</p>
+          </details>
+          <details>
+            <summary>هل يوجد توصيل داخل الأردن؟</summary>
+            <p>نعم، توصيل لجميع المحافظات .</p>
+          </details>
+          <details>
+            <summary>هل العطور مناسبة للهدايا؟</summary>
+            <p>نعم، التغليف أنيق ويمكن إضافة بطاقة إهداء.</p>
+          </details>
+        </div>
+
+        <div class="card">
+          <details>
+            <summary>كيف أختار العطر المناسب؟</summary>
+            <p>اختر حسب ذوقك: منعش للنهار، دافئ للمساء، وعود للمناسبات.</p>
+          </details>
+          <details>
+            <summary>هل يوجد أحجام مختلفة؟</summary>
+            <p>   100ml.</p>
+          </details>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  
+
+        <div class="card">
+          <b>بيانات التواصل</b>
+          <p class="muted" style="margin-top:8px">
+            • إنستغرام: <span class="chip">@yourbrand</span><br/>
+            • واتساب: <span class="chip" id="waNumber">+962 7X XXX XXXX</span><br/>
+            • موقعك: <span class="chip">عمّان - الأردن</span>
+          </p>
+
+          <div style="margin-top:10px">
+            <b>مواعيد العمل</b>
+            <p class="muted" style="margin:8px 0 0">يوميًا 10:00 ص - 8:00 م </p>
+          </div>
+
+          <div style="margin-top:10px">
+            <b>لماذا التواصل عبر واتساب؟</b>
+            <p class="muted" style="margin:8px 0 0">
+              • سهولة الطلب والمتابعة<br/>
+              • تواصل مباشر وسريع<br/>
+              • مشاركة صور وفيديوهات للمنتجات
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="brand" style="gap:10px">
+        <span class="logo"><img src="New folder/mh.png" alt="logo"></span>
+        <span>متجر MHللعطور</span>
+      </div>
+      <p style="margin:10px 0 0">
+        براند عطور يقدم روائح مختارة بعناية، بتصميم أنيق وتجربة طلب سهلة.
+      </p>
+      <p class="muted" style="margin:10px 0 0">© <span id="year"></span> جميع الحقوق محفوظة.</p>
+    </div>
+   
+  </div>
+</footer>
+
+<a class="wa" href="#" onclick="openWhatsApp(); return false;" aria-label="تواصل واتساب">
+  <span class="dot"></span>
+  <span>تواصل واتساب</span>
+</a>
+
+
+<!-- JS الخارجي -->
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1053 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>عطور رجالي - MH</title>
+  <meta name="description" content="قسم العطور الرجالي - متجر MH" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- زر السلة -->
+  <button class="cart-fab" id="cartBtn" type="button">
+    🛒 <span class="cart-count" id="cartCount">0</span>
+  </button>
+
+  <!-- خلفية -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <!-- لوحة السلة -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <header class="cart-header">
+      <h3>سلة المشتريات</h3>
+      <button class="cart-close" id="cartClose" type="button">✕</button>
+    </header>
+
+    <div class="cart-body" id="cartItems"></div>
+
+    <footer class="cart-footer">
+      <div class="cart-row">
+        <span>المجموع</span>
+        <b id="cartTotal">0.00 JOD</b>
+      </div>
+
+      <div class="cart-actions">
+        <button class="cart-btn" id="clearCart" type="button">تفريغ السلة</button>
+        <button class="cart-btn primary" id="checkoutBtn" type="button">إتمام الطلب</button>
+      </div>
+
+      <p class="cart-note" id="checkoutNote" style="display:none;"></p>
+    </footer>
+  </aside>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="العودة للرئيسية">
+        <span class="logo"><img src="New folder/mh.png" alt="logo"></span>
+        <span>متجر MH للعطر</span>
+      </a>
+
+      <nav aria-label="روابط التنقل">
+        <ul>
+          <li><a href="index.html#about">عن البراند</a></li>
+          <li><a href="index.html#collection">الكوليكشن</a></li>
+          <li><a href="men.html">عطور رجالي</a></li>
+          <li><a href="women.html">عطور نسائي</a></li>
+          <li><a href="index.html#faq">الأسئلة</a></li>
+          <li><a href="index.html#contact">تواصل</a></li>
+        </ul>
+      </nav>
+
+      <div class="cta">
+        <a class="btn" href="index.html#collection">استعرض العطور</a>
+        <a class="btn primary" href="index.html#contact">اطلب الآن</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section style="padding:36px 0">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>عطور رجالي</h2>
+            <p>روائح قوية، فخمة، وثبات عالي</p>
+          </div>
+          <a class="btn" href="index.html">⬅ رجوع للرئيسية</a>
+        </div>
+
+        <!-- ✅ Products واحد فقط (الـ grid لحاله بعمل صفوف 4) -->
+        <div class="products">
+
+          <!-- 1 -->
+          <article class="card product">
+              <img src="New folder (2)/عطر لطافة ماهر عادي .png" alt="عطر ماهر عادي من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر ماهر عادي للرجال من لطافه </b>
+              <div class="price">
+                <b>14.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button type="button" class="btn primary"
+                  onclick="addToCart({id:'p1', name:'عطر ماهر عادي للرجال من لطافة ', price:14.00, qty:1, img:'New folder (2)/عطر لطافة ماهر عادي .png', note:'50ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر ماهر عادي للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="card product">
+              <img src="New folder (2)/عطر لطافة ماهر اسود.png" alt="عطر ماهر أسود من لطافة رجالي">
+            
+            <div class="prod-body">
+              <b>عطر ماهر أسود للرجال من لطافه</b>
+              <div class="price">
+                <b>14.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button type="button" class="btn primary"
+                  onclick="addToCart({id:'p2', name:'عطر ماهر أسود للرجال من لطافة ', price:14.00, qty:1, img:'New folder (2)/عطر لطافة ماهر اسود.png', note:'50ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر ماهر أسود للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="card product">
+            
+              <img src="New folder (2)/عطر لطافة ماهر سلفر.png" alt="عطر ماهر سلفر من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر ماهر سلفر للرجال من لطافة </b>
+              <div class="price">
+                <b>14.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p3', name:'عطر ماهر سلفر للرجال من لطافة ', price:14.00, qty:1, img:'New folder (2)/عطر لطافة ماهر سلفر.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر ماهر سلفر للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="card product">
+              <img src="New folder (2)/عطر لطافة نجدية.png" alt="عطر نجدية من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر نجدية للرجال من لطافة </b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p4', name:'عطر نجدية للرجال من لطافة ', price:8.00, qty:1, img:'New folder (2)/عطر لطافة نجدية.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر نجدية للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 (خمرة) -->
+          <article class="card product">
+              <img src="New folder (2)/عطر لطافة خمرة.png" alt="عطر خمرة من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر خمرة للرجال من لطافة </b>
+              <div class="price">
+                <b>22.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button type="button" class="btn primary"
+                  onclick="addToCart({id:'p5', name:'عطر خمرة للرجال من لطافة ', price:22.00, qty:1, img:'New folder (2)/عطر لطافة خمرة.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر خمرة للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ✅ أي منتجات ثانية: انسخ نفس شكل الكرت هذا -->
+          <!-- مثال placeholder -->
+           <!-- 6 -->
+          <article class="card product">
+              <img src="New folder (2)/عطر لطافة خمرة قهوة.png" alt="عطر لطافة خمرة قهوة">
+            <div class="prod-body">
+              <b>عطر خمرة قهوة للرجال من لطافة </b>
+              <div class="price">
+                <b>22.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p6', name:'عطر خمرة قهوة للرجال من لطافة ', price:22.00, qty:1, img:'New folder (2)/عطر لطافة خمرة قهوة.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر خمرة قهوة للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 7 -->
+          <article class="card product">
+              <img src="New folder (2)/عطر لطافة خلطة لطافة.png" alt="عطر خلطة لطافة من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر خلطة لطافة للرجال من لطافة </b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p7', name:'عطر خلطة لطافة للرجال من لطافة ', price:12.00, qty:1, img:'New folder (2)/عطر لطافة خلطة لطافة.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر خلطة لطافة للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 8 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة شاهين فضي.png" alt="عطر شاهين فضي من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر شاهين فضي للرجال من لطافة </b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p8', name:'عطر شاهين فضي للرجال من لطافة ', price:25.00, qty:1, img:'New folder (2)/عطر لطافة شاهين فضي.png.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر شاهين فضي للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 9 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة امير العرب.png" alt="عطر امير العرب من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر امير العرب للرجال من لطافة </b>
+              <div class="price">
+                <b>10.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p9', name:'عطر امير العرب للرجال من لطافة ', price:10.00, qty:1, img:'New folder (2)/عطر لطافة امير العرب.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر امير العرب للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+   
+          <!-- 10 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة امير العرب امبريم.png " alt="عطر امير العرب امبريم  من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر امير العرب امبريم للرجال من لطافة </b>
+              <div class="price">
+                <b>10.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p10', name:'عطر امير العرب امبريم للرجال من لطافة ', price:10.00, qty:1, img:'New folder (2)/عطر لطافة امير العرب امبريم.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر امير العرب امبريم للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة امير العود انتس عود.png " alt="عطر امير العود انتس عود من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر امير العود انتس عود للرجال من لطافة </b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p11', name:'عطر امير العود انتس عود للرجال من لطافة ', price:8.00, qty:1, img:'New folder (2)/عطر لطافة امير العود انتس عود.png ', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر امير العود انتس عود للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة امير العود او دي برفيوم.png" alt="عطر  امير العود او دي برفيوم من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر امير العود للرجال من لطافة </b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p12', name:'عطر امير العود للرجال من لطافة ', price:8.00, qty:1, img:'New folder (2)/عطر لطافة امير العود او دي برفيوم.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر امير العود  للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          
+          <!-- 13 -->
+            <article class="card product">
+            <img src="New folder (2)/عطر لطافة بديع العود.png" alt="عطر  بديع العود من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر  بديع العود للرجال من لطافة </b>
+              <div class="price">
+                <b>13.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p13', name:'عطر  بديع العود  للرجال من لطافة ', price:13.00, qty:1, img:'New folder (2)/عطر لطافة بديع العود.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  بديع العود  للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+            <!--14-->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة بديع العود ابيض هاض للجنسين.png" alt="عطر  بديع العود ابيض هاض للجنسين من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر  بديع العود ابيض  للجنسين من لطافة </b>
+              <div class="price">
+                <b>13.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p14', name:'عطر  بديع العود ابيض  للجنسين من لطافة ', price:13.00, qty:1, img:'New folder (2)/عطر لطافة بديع العود ابيض هاض للجنسين.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  بديع العود ابيض  للجنسين من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 15 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة بلو سفاير.png" alt="عطر  بلو سفاير من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر  بلو سفاير للرجال من لطافة </b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p15', name:'عطر  بلو سفاير للرجال من لطافة ', price:25.00, qty:1, img:'New folder (2)/عطر لطافة بلو سفاير.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  بلو سفاير للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 16 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة سمو.png" alt="عطر  سمو من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر  سمو للرجال من لطافة </b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p12', name:'عطر  سمو للرجال من لطافة ', price:8.00, qty:1, img:'New folder (2)/عطر لطافة سمو.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  سمو للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 17 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة آفاق ٢٥ بس للجنسين.png" alt="عطر  آفاق  للجنسين من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر آفاق للجنسين من لطافة </b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p13', name:'عطر آفاق للجنسين من لطافة ', price:25.00, qty:1, img:'New folder (2)/عطر لطافة آفاق ٢٥ بس للجنسين.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر آفاق للجنسين من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+            <!-- 18 -->
+            <article class="card product">
+            <img src="New folder (2)/عطر لطافة اسد.png" alt="عطر  اسد من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر  اسد للرجال من لطافة </b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p14', name:'عطر  اسد للرجال من لطافة ', price:12.00, qty:1, img:'New folder (2)/عطر لطافة اسد.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  اسد للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 19 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة أسد بني .png" alt="عطر  أسد بني من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر  أسد بني للرجال من لطافة </b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p15', name:'عطر  أسد بني للرجال من لطافة ', price:12.00, qty:1, img:'New folder (2)/عطر لطافة أسد بني .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  أسد بني للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 20 -->
+          <article class="card product">
+            <img src="New folder (2)/عطر لطافة أسد زنجبار.png" alt="عطر  أسد زنجبار من لطافة رجالي">
+            <div class="prod-body">
+              <b>عطر  أسد زنجبار للرجال من لطافة </b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p16', name:'عطر  أسد زنجبار للرجال من لطافة ', price:12.00, qty:1, img:'New folder (2)/عطر لطافة أسد زنجبار.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  أسد زنجبار للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 21 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي رمز الرصاصي 9325.png" alt="عطر   رمز الرصاصي 9325  للرجال">
+            <div class="prod-body">
+              <b>عطر  رمز الرصاصي 9325   للرجال</b>
+              <div class="price">
+                <b>18.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p17', name:'عطر  رمز الرصاصي 9325   للرجال', price:18.00, qty:1, img:'New folder (2)/عطر الرصاصي رمز الرصاصي 9325.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  رمز الرصاصي 9325   للرجال')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 22 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي رمز الرصاصي 9459.png" alt="عطر  رمز الرصاصي 9459  للرجال">
+            <div class="prod-body">
+              <b>عطر  رمز الرصاصي 9459   للرجال</b>
+              <div class="price">
+                <b>18.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p18', name:'عطر  رمز الرصاصي 9459   للرجال', price:18.00, qty:1, img:'New folder (2)/عطر الرصاصي رمز الرصاصي 9459.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  رمز الرصاصي 9459   للرجال')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          <!-- 23 -->
+           <article class="card product">
+            <img src="New folder (2)/(4).png" alt=" عطر رمز الرصاصي 9453 رجالي">
+            <div class="prod-body">
+              <b>عطر  رمز الرصاصي 9453   للرجال</b>
+              <div class="price">
+                <b>18.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p19', name:'عطر  رمز الرصاصي 9453   رجالي', price:18.00, qty:1, img:'New folder (2)/(4).png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  رمز الرصاصي 9453   رجالي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 20 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي دارج للرجال.png " alt="عطر دارج من الرصاصي رجالي">
+            <div class="prod-body">
+              <b>عطر  دارج للرجال من الرصاصي </b>
+              <div class="price">
+                <b>15.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p20', name:'عطر  دارج من الرصاصي رجالي', price:15.00, qty:1, img:'New folder (2)/عطر الرصاصي دارج للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  دارج من الرصاصي رجالي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+            <!-- 21 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس الكسير للجنسين.png" alt="عطر  هوس الكسير للجنسين من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس الكسير من الرصاصي للجنسين</b>
+              <div class="price">
+                <b>35.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p21', name:'عطر  هوس الكسير للجنسين', price:35.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس الكسير للجنسين.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس الكسير للجنسين')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+            <!-- 22 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس ايس للرجال .png" alt="عطر  هوس ايس للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس ايس للرجال من الرصاصي</b>
+              <div class="price">
+                <b>35.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p22', name:'عطر  هوس ايس للرجال من الرصاصي', price:35.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس ايس للرجال .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس ايس للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+           
+           <!-- 23 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس تروبيكال للرجال.png   " alt="عطر  هوس تروبيكال للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس تروبيكال للرجال من الرصاصي</b>
+              <div class="price">
+                <b>35.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p23', name:'عطر  هوس تروبيكال للرجال من الرصاصي', price:35.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس تروبيكال للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس تروبيكال للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 24 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس للرجال .png    " alt="عطر  هوس  للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس  للرجال من الرصاصي</b>
+              <div class="price">
+                <b>30.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p24', name:'عطر  هوس  للرجال من الرصاصي', price:30.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس للرجال .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس  للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+
+          </article>
+
+          <!-- 25 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس كوبرا للرجال.png" alt="عطر  هوس كوبرا للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس كوبرا للرجال من الرصاصي</b>
+              <div class="price">
+                <b>31.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p25', name:'عطر  هوس كوبرا للرجال من الرصاصي', price:31.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس كوبرا للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس كوبرا للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 26 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي هوس ماليبو للجنسين .png" alt="عطر  هوس ماليبو للجنسين من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس ماليبو للجنسين من الرصاصي</b>
+              <div class="price">
+                <b>35.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p26', name:'عطر  هوس ماليبو للجنسين من الرصاصي', price:35.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس ماليبو للجنسين .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس ماليبو للجنسين من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!--27-->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي شهرة للرجال .png" alt="عطر  هوس شهرة للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  هوس شهرة للرجال من الرصاصي</b>
+              <div class="price">
+                <b>18.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p27', name:'عطر  هوس شهرة للرجال من الرصاصي', price:18.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس شهرة للرجال .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس شهرة للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 28 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي اغراء للرجال.png" alt="عطر   اغراء للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر   اغراء للرجال من الرصاصي</b>
+              <div class="price">
+                <b>15.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p28', name:'عطر   اغراء للرجال من الرصاصي', price:15.00, qty:1, img:'New folder (2)/عطر الرصاصي اغراء للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر   اغراء للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 29 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي رويال بلو للرجال.png" alt="عطر   رويال بلو للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر   رويال بلو للرجال من الرصاصي</b>
+              <div class="price">
+                <b>13.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p29', name:'عطر   رويال بلو للرجال من الرصاصي', price:13.00, qty:1, img:'New folder (2)/عطر الرصاصي رويال بلو للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر   رويال بلو للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 30 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي رويال للرجال.png" alt="عطر رويال  للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  رويال للرجال من الرصاصي</b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p30', name:'عطر  رويال للرجال من الرصاصي', price:12.00, qty:1, img:'New folder (2)/عطر الرصاصي رويال للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  هوس كوبرا للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 31 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر الرصاصي ريليشن.png" alt="عطر  ريليشن للرجال من الرصاصي">
+            <div class="prod-body">
+              <b>عطر  ريليشن للرجال من الرصاصي</b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p31', name:'عطر  ريليشن للرجال من الرصاصي', price:12.00, qty:1, img:'New folder (2)/عطر الرصاصي ريليشن.png.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  ريليشن للرجال من الرصاصي')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 32 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة انا الابيض للجنسين.png" alt="عطر انا الابيض للجنسين من لطافة">
+            <div class="prod-body">
+              <b>عطر  انا الابيض للجنسين من لطافة</b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p32', name:'عطر  انا الابيض للجنسين من لطافة', price:8.00, qty:1, img:'New folder (2)/عطر لطافة انا الابيض للجنسين.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  انا الابيض للجنسين من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 33 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة اعجازي فضي .png" alt="عطر  اعجازي فضي من لطافة">
+            <div class="prod-body">
+              <b>عطر  اعجازي فضي من لطافة</b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p33', name:'عطر  اعجازي فضي من لطافة', price:8.00, qty:1, img:'New folder (2)/عطر لطافة اعجازي فضي.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  اعجازي فضي من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 34 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة اعجازي للرجال.png" alt="عطر  اعجازي للرجال من لطافة">
+            <div class="prod-body">
+              <b>عطر  اعجازي للرجال من لطافة</b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p34', name:'عطر  اعجازي للرجال من لطافة', price:8.00, qty:1, img:'New folder (2)/عطر لطافة اعجازي للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  اعجازي للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 35 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة النشامة.png" alt="عطر النشامة للرجال من لطافة">
+            <div class="prod-body">
+              <b>عطر  النشامة للرجال من لطافة</b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p35', name:'عطر  النشامة للرجال من لطافة', price:25.00, qty:1, img:'New folder (2)/عطر لطافة النشامة.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  النشامة للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 36 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة النبل سفير .png" alt="عطر  النبل سفير من لطافة">
+            <div class="prod-body">
+              <b>عطر  النبل سفير من لطافة</b>
+              <div class="price">
+                <b>18.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p36', name:'عطر  النبل سفير من لطافة', price:18.00, qty:1, img:'New folder (2)/عطر لطافة النبل سفير .png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  النبل سفير من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 37 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة القيم فضي.png" alt="عطر  القيم فضي من لطافة">
+            <div class="prod-body">
+              <b>عطر  القيم فضي من لطافة</b>
+              <div class="price">
+                <b>30.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p37', name:'عطر  القيم فضي من لطافة', price:30.00, qty:1, img:'New folder (2)/عطر لطافة القيم فضي.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  القيم فضي من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 38 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة العريق سلفر.png" alt="عطر  العريق سلفر من لطافة">
+            <div class="prod-body">
+              <b>عطر  العريق سلفر من لطافة</b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p38', name:'عطر  العريق سلفر من لطافة', price:25.00, qty:1, img:'New folder (2)/عطر لطافة العريق سلفر.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  العريق سلفر من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 39 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة العميد.png" alt="عطر العميد من لطافة">
+            <div class="prod-body">
+              <b>عطر  العميد من لطافة</b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p39', name:'عطر  العميد من لطافة', price:25.00, qty:1, img:'New folder (2)/عطر لطافة العميد.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  العميد من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 40 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة ليل ملكي عود.png" alt="عطر  ليل ملكي عود من لطافة">
+            <div class="prod-body">
+              <b>عطر  ليل ملكي عود من لطافة</b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p40', name:'عطر  ليل ملكي عود من لطافة', price:8.00, qty:1, img:'New folder (2)/عطر لطافة ليل ملكي عود.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  ليل ملكي عود من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 41 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة قائد الفرسان.png" alt="عطر  قائد الفرسان من لطافة">
+            <div class="prod-body">
+              <b>عطر  قائد الفرسان من لطافة</b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p41', name:'عطر  قائد الفرسان من لطافة', price:8.00, qty:1, img:'New folder (2)/عطر لطافة قائد الفرسان.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  قائد الفرسان من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 42 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة فخر لطافة للرجال.png" alt="عطر فخر لطافة للرجال من لطافة">
+            <div class="prod-body">
+              <b>عطر  فخر لطافة للرجال  </b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p25', name:'عطر  هوس كوبرا للرجال من الرصاصي', price:31.00, qty:1, img:'New folder (2)/عطر الرصاصي هوس كوبرا للرجال.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  فخر لطافة للرجال من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 43 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة شيخ الشيوخ اسود.png" alt="عطر  شيخ الشيوخ اسود من لطافة">
+            <div class="prod-body">
+              <b>عطر  شيخ الشيوخ اسود من لطافة</b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p43', name:'عطر  شيخ الشيوخ اسود من لطافة', price:8.00, qty:1, img:'New folder (2)/عطر لطافة شيخ الشيوخ اسود.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  شيخ الشيوخ اسود من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 44 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة عشق الشيوخ فضي.png" alt="عطر عشق الشيوخ فضي من لطافة">
+            <div class="prod-body">
+              <b>عطر  عشق الشيوخ فضي من لطافة</b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p44', name:'عطر  عشق الشيوخ فضي من لطافة', price:25.00, qty:1, img:'New folder (2)/عطر لطافة عشق الشيوخ فضي.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  عشق الشيوخ فضي من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 45 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة اجود.png" alt="عطر  اجود من لطافة">
+            <div class="prod-body">
+              <b>عطر  اجود من لطافة</b>
+              <div class="price">
+                <b>20.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p45', name:'عطر  اجود من لطافة', price:20.00, qty:1, img:'New folder (2)/عطر لطافة اجود.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  اجود من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 46 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة قائد او دي بارفان.png  " alt="عطر  قائد او دي بارفان من لطافة">
+            <div class="prod-body">
+              <b>عطر  قائد من لطافة</b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p46', name:'عطر  قائد  لطافة', price:12.00, qty:1, img:'New folder (2)/عطر لطافة قائد او دي بارفان.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  قائد  لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 47 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة اديب.png" alt="عطر  اديب من لطافة">
+            <div class="prod-body">
+              <b>عطر  اديب من لطافة</b>
+              <div class="price">
+                <b>12.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p47', name:'عطر  اديب من لطافة', price:12.00, qty:1, img:'New folder (2)/عطر لطافة اديب.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  اديب من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 48 -->
+           <article class="card product">
+            <img src="New folder (2)/عطر لطافة ثروة فضي.png" alt="عطر  ثروة فضي من لطافة">
+            <div class="prod-body">
+              <b>عطر  ثروة فضي من لطافة</b>
+              <div class="price">
+                <b>25.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p48', name:'عطر  ثروة فضي من لطافة', price:25.00, qty:1, img:'New folder (2)/عطر لطافة ثروة فضي.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر  ثروة فضي من لطافة')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+          
+          <!-- 49 -->
+           <article class="card product">
+            <img src="New folder (2)/رمز لطافة الفضي.png " alt="عطر رمز لطافة للرجال  ">
+            <div class="prod-body">
+              <b>عطر رمز لطافة الفضي للرجال  </b>
+              <div class="price">
+                <b>8.00 JOD</b>
+              </div>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn primary"
+                  onclick="addToCart({id:'p49', name:'عطر رمز لطافة الفضي للرجال  ', price:8.00, qty:1, img:'New folder (2)/رمز لطافة الفضي.png', note:'100ml'})">
+                  أضف للسلة
+                </button>
+                <a class="btn" href="index.html#contact" onclick="prefill('عطر رمز لطافة الفضي للرجال  ')">اسأل عنه</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+       
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="gap:10px">
+          <span class="logo"><img src="New folder/mh.png" alt="logo"></span>
+          <span>متجر MH للعطور</span>
+        </div>
+        <p style="margin:10px 0 0">© <span id="year"></span> جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
